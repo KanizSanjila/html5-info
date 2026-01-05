@@ -1,0 +1,15 @@
+nav ul{
+    display: flex;
+}
+
+nav li{
+    list-style: none;
+    margin-right: 10px;
+}
+nav li a{
+    text-decoration: none;
+    color: rgba(247, 241, 243, 0.842);
+}
+nav li:hover{
+    background-color: rgb(66, 4, 20);
+}

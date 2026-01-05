@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+         form .basic-info label{
+           display: block; 
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+<body>
+   <header>
+    <nav>
+        <ul>
+            <li><a href="blogs.html">BLOG</a></li>         
+            <li><a href="center.html">CENTER</a></li>
+            <li><a href="flex.html">FLEX</a></li>
+            <li><a href="table.html">TABLE</a></li>
+            <li><a href="form.html">FORM</a></li>
+            <li><a href="auto.html">AUTO</a></li>
+        </ul>
+    </nav>
+    </header>
+    <main>
+    <section>
+        <h2>jamal mother pitha ghor</h2>
+        <form>
+           <fieldset class="basic-info">
+            <legend>basic info</legend>
+             <label for="name">your name</label>
+            <input type="text" name="" id="name">
+
+            <label for="eamil">your email</label>
+            <input type="email" name="" id="email">
+           </fieldset>
+
+            <fieldset>
+                <legend>pitha info</legend>
+                <input type="radio" name="pitha" id="chitoy">
+                <label for="chitoy">chitoy</label>
+
+                <input type="radio" name="pitha" id="vapa">
+                <label for="vapa">vapa</label>
+
+                <input type="radio" name="pitha" id="dalpuri">
+                <label for="dalpuri">dalpuri</label>
+                  
+            </fieldset>
+            <fieldset>
+                <legend>vorta selection</legend>
+                <input type="checkbox" name="vorta" id="sorisha">
+                <label for="sorisha">sorisha</label>
+                <input type="checkbox" name="vorta" id="shutki">
+                <label for="shutki">shutki</label>
+
+                <input type="checkbox" name="vorta" id="morich">
+                <label for="morich">morich</label>
+            </fieldset>
+            <fieldset>
+                <legend>extra info</legend>
+                <textarea cols="50" rows="5" name="" id=""></textarea>
+            </fieldset>
+            <input type="submit" value="submit">
+            <input type="reset" value="reset">
+        </form>
+    </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
